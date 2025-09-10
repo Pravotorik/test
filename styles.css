@@ -1,0 +1,433 @@
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+            min-height: 100vh;
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #4a6fa5 0%, #6b8cbc 100%);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            transform: rotate(30deg);
+        }
+
+        .header h1 {
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            font-weight: 700;
+            position: relative;
+            letter-spacing: -0.5px;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .internship-card {
+            background: white;
+            border-radius: 18px;
+            padding: 35px;
+            margin-bottom: 35px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            border: 1px solid #eef2f7;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .internship-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(74, 111, 165, 0.15);
+        }
+
+        .internship-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: linear-gradient(to bottom, #4a6fa5, #6b8cbc);
+        }
+
+        .company-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #f0f5ff;
+        }
+
+        .company-logo {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #4a6fa5 0%, #6b8cbc 100%);
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 28px;
+            font-weight: bold;
+            margin-right: 25px;
+            box-shadow: 0 5px 15px rgba(74, 111, 165, 0.2);
+        }
+
+        .company-info h2 {
+            color: #2c3e50;
+            margin-bottom: 5px;
+            font-size: 1.8em;
+            font-weight: 700;
+        }
+
+        .company-info .tag {
+            display: inline-block;
+            background: #e8f0fe;
+            color: #4a6fa5;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-right: 8px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            color: #4a6fa5;
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+        }
+
+        .section-title::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            background: #4a6fa5;
+            border-radius: 50%;
+            margin-right: 12px;
+        }
+
+        .task-box {
+            background: #f8fafd;
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 4px solid #4a6fa5;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .task-box:hover {
+            background: #f0f7ff;
+            transform: translateX(5px);
+        }
+
+        .requirements-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .requirements-list li {
+            padding: 10px 0;
+            padding-left: 30px;
+            position: relative;
+            border-bottom: 1px solid #f0f5ff;
+            transition: all 0.2s ease;
+        }
+
+        .requirements-list li:hover {
+            background: #f8fafd;
+            border-radius: 8px;
+            padding-left: 35px;
+        }
+
+        .requirements-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #4a6fa5;
+            font-weight: bold;
+            font-size: 1.2em;
+            width: 24px;
+            height: 24px;
+            background: #e8f0fe;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .deadline {
+            display: inline-flex;
+            align-items: center;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+            color: #c44569;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: 600;
+            margin-top: 10px;
+            box-shadow: 0 4px 10px rgba(255, 154, 158, 0.2);
+        }
+
+        .deadline svg {
+            width: 18px;
+            height: 18px;
+            margin-right: 8px;
+        }
+
+        .submission-area {
+            background: #f8fafd;
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 30px;
+            border: 2px dashed #cbd7e9;
+            transition: all 0.3s ease;
+        }
+
+        .submission-area:hover {
+            border-color: #4a6fa5;
+            background: #f0f7ff;
+        }
+
+        .file-upload {
+            position: relative;
+            display: inline-block;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .file-upload input[type="file"] {
+            position: absolute;
+            opacity: 0;
+            width: 100%;
+            height: 100%;
+            cursor: pointer;
+        }
+
+        .file-upload-label {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px;
+            background: white;
+            border: 2px dashed #cbd7e9;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            color: #7f8c8d;
+        }
+
+        .file-upload:hover .file-upload-label {
+            border-color: #4a6fa5;
+            background: #f8fafd;
+            color: #4a6fa5;
+        }
+
+        .file-upload-icon {
+            width: 60px;
+            height: 60px;
+            margin-bottom: 15px;
+            fill: #cbd7e9;
+            transition: all 0.3s ease;
+        }
+
+        .file-upload:hover .file-upload-icon {
+            fill: #4a6fa5;
+            transform: scale(1.1);
+        }
+
+        .text-area {
+            width: 100%;
+            min-height: 150px;
+            padding: 20px;
+            border: 2px solid #e1e8ed;
+            border-radius: 12px;
+            font-size: 16px;
+            resize: vertical;
+            transition: all 0.3s ease;
+            font-family: inherit;
+            background: white;
+        }
+
+        .text-area:focus {
+            outline: none;
+            border-color: #4a6fa5;
+            box-shadow: 0 0 0 3px rgba(74, 111, 165, 0.1);
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #4a6fa5 0%, #6b8cbc 100%);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 15px rgba(74, 111, 165, 0.3);
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(74, 111, 165, 0.4);
+        }
+
+        .submit-btn:active {
+            transform: translateY(0);
+        }
+
+        .submit-btn svg {
+            width: 20px;
+            height: 20px;
+            margin-right: 10px;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-left: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .status-active {
+            background: linear-gradient(135deg, #a8e6cf 0%, #dcedc1 100%);
+            color: #2e7d32;
+        }
+
+        .status-closed {
+            background: linear-gradient(135deg, #ffc4c4 0%, #ffd8cb 100%);
+            color: #c62828;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2.2em;
+            }
+            
+            .company-header {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .company-logo {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+            
+            .internship-card {
+                padding: 25px;
+            }
+            
+            .file-upload-label {
+                padding: 30px;
+            }
+        }
+
+        .floating-shapes {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: -1;
+        }
+
+        .shape {
+            position: absolute;
+            opacity: 0.05;
+            animation: float 25s infinite linear;
+            filter: blur(2px);
+        }
+
+        .shape:nth-child(1) {
+            width: 90px;
+            height: 90px;
+            background: #4a6fa5;
+            border-radius: 50%;
+            top: 15%;
+            left: 10%;
+            animation-duration: 22s;
+        }
+
+        .shape:nth-child(2) {
+            width: 70px;
+            height: 70px;
+            background: #6b8cbc;
+            transform: rotate(45deg);
+            top: 65%;
+            right: 15%;
+            animation-duration: 28s;
+            animation-delay: 5s;
+        }
+
+        .shape:nth-child(3) {
+            width: 110px;
+            height: 110px;
+            background: #a8c2e5;
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+            bottom: 25%;
+            left: 35%;
+            animation-duration: 30s;
+            animation-delay: 10s;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0) rotate(0deg);
+            }
+            50% {
+                transform: translateY(-40px) rotate(180deg);
+            }
+            100% {
+                transform: translateY(0) rotate(360deg);
+            }
+        }
